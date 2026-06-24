@@ -1,0 +1,87 @@
+Experiment: remove bottom 5% group leave-out validation, 5 runs, multi-target evaluation
+EXP_DIR: /u/zyu24/Resnet18/results/exp-rem-bot-5runs
+baseline_epochs: 10
+removed_epochs: 10
+num_repeat_runs: 5
+tracin_last_n_per_baseline_run: 5
+tracin_design: compute TracIn scores from all 5 baseline runs, then average
+tracin_score_col: tracin_score
+tracin_k: None
+remove_percent: 0.05
+num_scored_for_tracin: 83484
+num_removed: 4174
+primary_target_test_idx_for_tracin: 32
+primary_target_y_true: 0
+num_target_samples: 4
+target_selection_path: /u/zyu24/Resnet18/results/exp-rem-bot-5runs/target_selection.csv
+target_results_path: /u/zyu24/Resnet18/results/exp-rem-bot-5runs/target_sample_results.csv
+
+Summary by condition:
+     condition  num_runs  primary_target_loss_mean  primary_target_loss_std  val_loss_mean  val_loss_std  test_loss_mean  test_loss_std  test_acc_mean  test_acc_std  target_loss_mean_all_targets  target_loss_std_all_targets  target_acc_on_targets  num_target_evals  num_unique_targets
+      baseline         5              2.395757e-02             4.441348e-02       0.028696      0.036878        0.015287       0.008082       0.997107      0.001894                      0.650276                     1.451407                   0.85                20                   4
+remove_bottom5         5              4.529950e-07             6.926454e-07       0.476977      0.193406        0.284941       0.079983       0.950207      0.009455                      3.280243                     4.933625                   0.60                20                   4
+
+Raw results:
+     condition  run_idx  seed  epochs  val_loss  val_acc  test_loss  test_acc  target_test_idx  target_y_true  target_y_pred  target_loss  num_removed  remove_percent tracin_score_col                   tracin_design
+      baseline        0     0      10  0.010276  1.00000   0.010143  0.998967             32.0            0.0            0.0 6.580943e-03          NaN             NaN              NaN                             NaN
+      baseline        1     1      10  0.101990  0.96875   0.030885  0.993802             32.0            0.0            0.0 2.288792e-05          NaN             NaN              NaN                             NaN
+      baseline        2     2      10  0.010172  1.00000   0.014389  0.996901             32.0            0.0            0.0 5.278386e-04          NaN             NaN              NaN                             NaN
+      baseline        3     3      10  0.004012  1.00000   0.008232  0.996901             32.0            0.0            0.0 1.060957e-05          NaN             NaN              NaN                             NaN
+      baseline        4     4      10  0.017029  1.00000   0.012787  0.998967             32.0            0.0            0.0 1.126456e-01          NaN             NaN              NaN                             NaN
+remove_bottom5        0     0      10  0.633086  0.90625   0.206860  0.963843             32.0            0.0            0.0 4.768370e-07       4174.0            0.05     tracin_score averaged across 5 baseline runs
+remove_bottom5        1     1      10  0.096240  0.93750   0.199587  0.955579             32.0            0.0            0.0 1.788138e-06       4174.0            0.05     tracin_score averaged across 5 baseline runs
+remove_bottom5        2     2      10  0.536994  0.90625   0.412369  0.940083             32.0            0.0            0.0 0.000000e+00       4174.0            0.05     tracin_score averaged across 5 baseline runs
+remove_bottom5        3     3      10  0.575848  0.87500   0.273632  0.939050             32.0            0.0            0.0 0.000000e+00       4174.0            0.05     tracin_score averaged across 5 baseline runs
+remove_bottom5        4     4      10  0.542717  0.90625   0.332256  0.952479             32.0            0.0            0.0 0.000000e+00       4174.0            0.05     tracin_score averaged across 5 baseline runs
+
+
+Selected target samples:
+ target_rank  idx                                                         path  y_true  ref_y_pred  ref_loss        selection_reason
+           0   32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg       0           0  0.006581   highest_loss_in_class
+           1  331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg       1           1  0.483790   highest_loss_in_class
+           2  719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg       2           0  4.376703 misclassified_high_loss
+           3  734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg       3           3  0.116369   highest_loss_in_class
+
+
+Multi-target raw results:
+     condition  run_idx  seed  target_test_idx                                                  target_path  target_y_true  target_y_pred  target_correct  target_loss
+      baseline        0     0               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 6.580943e-03
+      baseline        0     0              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              1            True 4.837902e-01
+      baseline        0     0              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              0           False 4.376703e+00
+      baseline        0     0              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.163691e-01
+      baseline        1     1               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 2.288792e-05
+      baseline        1     1              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 5.052071e+00
+      baseline        1     1              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 9.480338e-03
+      baseline        1     1              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.738348e-03
+      baseline        2     2               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 5.278386e-04
+      baseline        2     2              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              1            True 5.078748e-03
+      baseline        2     2              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 8.972433e-04
+      baseline        2     2              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              2           False 2.344925e+00
+      baseline        3     3               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 1.060957e-05
+      baseline        3     3              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              1            True 3.804739e-01
+      baseline        3     3              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 2.076062e-02
+      baseline        3     3              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.331479e-04
+      baseline        4     4               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 1.126456e-01
+      baseline        4     4              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              1            True 1.612573e-02
+      baseline        4     4              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 7.253449e-02
+      baseline        4     4              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 4.657136e-03
+remove_bottom5        0     0               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 4.768370e-07
+remove_bottom5        0     0              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 1.092225e+01
+remove_bottom5        0     0              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              0           False 2.688834e+00
+remove_bottom5        0     0              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 2.772080e-02
+remove_bottom5        1     1               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 1.788138e-06
+remove_bottom5        1     1              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 1.556363e+01
+remove_bottom5        1     1              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              0           False 1.098228e+00
+remove_bottom5        1     1              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.018601e-03
+remove_bottom5        2     2               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 0.000000e+00
+remove_bottom5        2     2              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 1.357107e+01
+remove_bottom5        2     2              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 1.689457e-01
+remove_bottom5        2     2              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.695012e-04
+remove_bottom5        3     3               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 0.000000e+00
+remove_bottom5        3     3              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 8.448956e+00
+remove_bottom5        3     3              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              2            True 6.161507e-01
+remove_bottom5        3     3              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 1.856773e-01
+remove_bottom5        4     4               32       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-1305450-2.jpeg              0              0            True 0.000000e+00
+remove_bottom5        4     4              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1              0           False 5.794588e+00
+remove_bottom5        4     4              719 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-9624303-2.jpeg              2              0           False 6.517311e+00
+remove_bottom5        4     4              734 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1081406-1.jpeg              3              3            True 3.104920e-04

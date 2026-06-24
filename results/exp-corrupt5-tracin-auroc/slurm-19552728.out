@@ -1,0 +1,853 @@
+Job started on gpub074.delta.ncsa.illinois.edu
+Time: Tue Jun 23 05:36:21 CDT 2026
+Python: /u/zyu24/miniconda3/envs/oct/bin/python
+Working dir: /u/zyu24/Resnet18
+torch: 2.11.0+cu128
+cuda: 12.8
+cuda available: True
+gpu count: 1
+device: cuda:0
+cwd: /u/zyu24/Resnet18
+train size: 83484
+val size: 32
+test size: 968
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/config.json
+================================================================================
+5% corruption detection run 1/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run0_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.423473 acc: 0.885295
+val loss: 0.142809 acc: 0.937500
+Epoch 2/10
+----------
+train loss: 0.370275 acc: 0.905347
+val loss: 0.072238 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.351020 acc: 0.912486
+val loss: 0.085811 acc: 1.000000
+Epoch 4/10
+----------
+train loss: 0.337811 acc: 0.916439
+val loss: 0.118115 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.319766 acc: 0.922847
+val loss: 0.118582 acc: 0.968750
+Epoch 6/10
+----------
+train loss: 0.302973 acc: 0.928417
+val loss: 0.123035 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.282361 acc: 0.933293
+val loss: 0.094843 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.258286 acc: 0.937305
+val loss: 0.096307 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.223610 acc: 0.941306
+val loss: 0.073003 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.178362 acc: 0.946385
+val loss: 0.089247 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run0_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run0_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_final.pth
+corrupt5 run 0 finished in 43.2 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run0_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       0            0               35        /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-137351-1.jpeg              0           0  0.783803   highest_loss_in_class
+       0            1              376        /u/zyu24/Resnet18/OCT2017 /test/DME/DME-778975-1.jpeg              1           2  3.362808 misclassified_high_loss
+       0            2              591 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-4951152-1.jpeg              2           0 11.170069 misclassified_high_loss
+       0            3              815 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-2509453-1.jpeg              3           1  1.923871 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_tracin_train_indices.csv
+Num TracIn train indices: 5000
+Corrupted in scored subset: 4174
+Corrupted rate in scored subset: 0.8348
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_scored_subset_sanity.csv
+WARNING: scored subset corrupted rate is outside sanity range. Resampling TracIn indices once to avoid stale/biased index files.
+After resampling:
+Num TracIn train indices: 5000
+Corrupted in scored subset: 229
+Corrupted rate in scored subset: 0.0458
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_scored_subset_sanity.csv
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run0_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run0_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run0_auc_metrics.csv
+AUC metrics:
+ run_idx  num_scored  num_corrupted_in_scored  num_clean_in_scored  corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline  auroc_bottom  auroc_top  auroc_abs  auprc_bottom  auprc_top  auprc_abs best_auroc_direction  best_auroc
+       0        5000                      229                 4771                    0.0458                    0.5                 0.0458         0.365      0.635   0.953826      0.239598    0.50704   0.712282                  abs    0.953826
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run0_corrupt_detection_roc.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run0_corrupt_detection_pr.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run0_score_distribution_by_corruption.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run0_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       0  bottom_1pct    bottom  50        5000                        229                    0.0458                      38               0.760                       0.165939               16.593886
+       0  bottom_5pct    bottom 250        5000                        229                    0.0458                      75               0.300                       0.327511                6.550218
+       0 bottom_10pct    bottom 500        5000                        229                    0.0458                      78               0.156                       0.340611                3.406114
+       0     top_1pct       top  50        5000                        229                    0.0458                      43               0.860                       0.187773               18.777293
+       0     top_5pct       top 250        5000                        229                    0.0458                     124               0.496                       0.541485               10.829694
+       0    top_10pct       top 500        5000                        229                    0.0458                     137               0.274                       0.598253                5.982533
+================================================================================
+5% corruption detection run 2/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run1_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.425092 acc: 0.885535
+val loss: 0.100078 acc: 1.000000
+Epoch 2/10
+----------
+train loss: 0.370219 acc: 0.905874
+val loss: 0.114443 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.350821 acc: 0.912390
+val loss: 0.086957 acc: 1.000000
+Epoch 4/10
+----------
+train loss: 0.335183 acc: 0.918128
+val loss: 0.139044 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.318641 acc: 0.924093
+val loss: 0.069286 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.304160 acc: 0.927902
+val loss: 0.080315 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.283889 acc: 0.933221
+val loss: 0.090830 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.257979 acc: 0.937006
+val loss: 0.076122 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.223859 acc: 0.941019
+val loss: 0.119245 acc: 0.968750
+Epoch 10/10
+----------
+train loss: 0.175560 acc: 0.945654
+val loss: 0.053486 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run1_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run1_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_final.pth
+corrupt5 run 1 finished in 43.5 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run1_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       1            0              100       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-2438783-2.jpeg              0           1 11.668700 misclassified_high_loss
+       1            1              434       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-8525575-3.jpeg              1           2  4.978730 misclassified_high_loss
+       1            2              638  /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-781814-1.jpeg              2           0  4.401364 misclassified_high_loss
+       1            3              797 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-2362579-1.jpeg              3           2  1.125709 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_tracin_train_indices.csv
+Num TracIn train indices: 5000
+Corrupted in scored subset: 4174
+Corrupted rate in scored subset: 0.8348
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_scored_subset_sanity.csv
+WARNING: scored subset corrupted rate is outside sanity range. Resampling TracIn indices once to avoid stale/biased index files.
+After resampling:
+Num TracIn train indices: 5000
+Corrupted in scored subset: 232
+Corrupted rate in scored subset: 0.0464
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_scored_subset_sanity.csv
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run1_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run1_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run1_auc_metrics.csv
+AUC metrics:
+ run_idx  num_scored  num_corrupted_in_scored  num_clean_in_scored  corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline  auroc_bottom  auroc_top  auroc_abs  auprc_bottom  auprc_top  auprc_abs best_auroc_direction  best_auroc
+       1        5000                      232                 4768                    0.0464                    0.5                 0.0464      0.565106   0.434894   0.949499      0.356238   0.265023   0.575911                  abs    0.949499
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run1_corrupt_detection_roc.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run1_corrupt_detection_pr.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run1_score_distribution_by_corruption.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run1_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       1  bottom_1pct    bottom  50        5000                        232                    0.0464                      35               0.700                       0.150862               15.086207
+       1  bottom_5pct    bottom 250        5000                        232                    0.0464                     110               0.440                       0.474138                9.482759
+       1 bottom_10pct    bottom 500        5000                        232                    0.0464                     126               0.252                       0.543103                5.431034
+       1     top_1pct       top  50        5000                        232                    0.0464                      37               0.740                       0.159483               15.948276
+       1     top_5pct       top 250        5000                        232                    0.0464                      81               0.324                       0.349138                6.982759
+       1    top_10pct       top 500        5000                        232                    0.0464                      92               0.184                       0.396552                3.965517
+================================================================================
+5% corruption detection run 3/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run2_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.425049 acc: 0.884984
+val loss: 0.157822 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.371254 acc: 0.906138
+val loss: 0.086604 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.350954 acc: 0.912882
+val loss: 0.092234 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.334660 acc: 0.918392
+val loss: 0.164611 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.321328 acc: 0.923482
+val loss: 0.071470 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.305327 acc: 0.927783
+val loss: 0.061590 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.284695 acc: 0.932849
+val loss: 0.063905 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.261538 acc: 0.937725
+val loss: 0.086225 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.230712 acc: 0.941019
+val loss: 0.076595 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.188509 acc: 0.944492
+val loss: 0.132529 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run2_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run2_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_final.pth
+corrupt5 run 2 finished in 43.2 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run2_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       2            0               65        /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-172472-6.jpeg              0           2  1.358839 misclassified_high_loss
+       2            1              307       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-4634094-2.jpeg              1           0  4.236042 misclassified_high_loss
+       2            2              510 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-1997439-4.jpeg              2           0  4.628835 misclassified_high_loss
+       2            3              924  /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-524640-1.jpeg              3           2  5.691101 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_tracin_train_indices.csv
+Num TracIn train indices: 5000
+Corrupted in scored subset: 4174
+Corrupted rate in scored subset: 0.8348
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_scored_subset_sanity.csv
+WARNING: scored subset corrupted rate is outside sanity range. Resampling TracIn indices once to avoid stale/biased index files.
+After resampling:
+Num TracIn train indices: 5000
+Corrupted in scored subset: 248
+Corrupted rate in scored subset: 0.0496
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_scored_subset_sanity.csv
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run2_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run2_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run2_auc_metrics.csv
+AUC metrics:
+ run_idx  num_scored  num_corrupted_in_scored  num_clean_in_scored  corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline  auroc_bottom  auroc_top  auroc_abs  auprc_bottom  auprc_top  auprc_abs best_auroc_direction  best_auroc
+       2        5000                      248                 4752                    0.0496                    0.5                 0.0496      0.464445   0.535555   0.959999      0.388506   0.326101   0.681435                  abs    0.959999
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run2_corrupt_detection_roc.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run2_corrupt_detection_pr.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run2_score_distribution_by_corruption.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run2_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       2  bottom_1pct    bottom  50        5000                        248                    0.0496                      45               0.900                       0.181452               18.145161
+       2  bottom_5pct    bottom 250        5000                        248                    0.0496                     106               0.424                       0.427419                8.548387
+       2 bottom_10pct    bottom 500        5000                        248                    0.0496                     110               0.220                       0.443548                4.435484
+       2     top_1pct       top  50        5000                        248                    0.0496                      35               0.700                       0.141129               14.112903
+       2     top_5pct       top 250        5000                        248                    0.0496                     104               0.416                       0.419355                8.387097
+       2    top_10pct       top 500        5000                        248                    0.0496                     121               0.242                       0.487903                4.879032
+================================================================================
+5% corruption detection run 4/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run3_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.427809 acc: 0.884661
+val loss: 0.137235 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.374161 acc: 0.904796
+val loss: 0.177021 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.355176 acc: 0.912247
+val loss: 0.157103 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.336987 acc: 0.917505
+val loss: 0.079721 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.322036 acc: 0.922728
+val loss: 0.085336 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.306845 acc: 0.927268
+val loss: 0.107366 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.288756 acc: 0.932179
+val loss: 0.072956 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.266432 acc: 0.936239
+val loss: 0.058906 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.236736 acc: 0.940456
+val loss: 0.116673 acc: 0.968750
+Epoch 10/10
+----------
+train loss: 0.195334 acc: 0.944624
+val loss: 0.066236 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run3_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run3_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_final.pth
+corrupt5 run 3 finished in 42.8 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run3_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       3            0              203       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-6190971-1.jpeg              0           1  6.295398 misclassified_high_loss
+       3            1              398       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-7939555-3.jpeg              1           2  2.156592 misclassified_high_loss
+       3            2              535 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-2403178-1.jpeg              2           0  3.470839 misclassified_high_loss
+       3            3              733 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1073137-1.jpeg              3           3  0.233023   highest_loss_in_class
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_tracin_train_indices.csv
+Num TracIn train indices: 5000
+Corrupted in scored subset: 4174
+Corrupted rate in scored subset: 0.8348
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_scored_subset_sanity.csv
+WARNING: scored subset corrupted rate is outside sanity range. Resampling TracIn indices once to avoid stale/biased index files.
+After resampling:
+Num TracIn train indices: 5000
+Corrupted in scored subset: 255
+Corrupted rate in scored subset: 0.051
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_scored_subset_sanity.csv
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run3_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run3_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run3_auc_metrics.csv
+AUC metrics:
+ run_idx  num_scored  num_corrupted_in_scored  num_clean_in_scored  corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline  auroc_bottom  auroc_top  auroc_abs  auprc_bottom  auprc_top  auprc_abs best_auroc_direction  best_auroc
+       3        5000                      255                 4745                     0.051                    0.5                  0.051        0.4834     0.5166   0.914349      0.294756   0.242992   0.426058                  abs    0.914349
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run3_corrupt_detection_roc.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run3_corrupt_detection_pr.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run3_score_distribution_by_corruption.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run3_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       3  bottom_1pct    bottom  50        5000                        255                     0.051                      36               0.720                       0.141176               14.117647
+       3  bottom_5pct    bottom 250        5000                        255                     0.051                      98               0.392                       0.384314                7.686275
+       3 bottom_10pct    bottom 500        5000                        255                     0.051                     109               0.218                       0.427451                4.274510
+       3     top_1pct       top  50        5000                        255                     0.051                      28               0.560                       0.109804               10.980392
+       3     top_5pct       top 250        5000                        255                     0.051                      85               0.340                       0.333333                6.666667
+       3    top_10pct       top 500        5000                        255                     0.051                     115               0.230                       0.450980                4.509804
+================================================================================
+5% corruption detection run 5/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run4_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.421229 acc: 0.886505
+val loss: 0.127261 acc: 0.937500
+Epoch 2/10
+----------
+train loss: 0.372094 acc: 0.905754
+val loss: 0.196319 acc: 0.937500
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.350650 acc: 0.912450
+val loss: 0.085575 acc: 1.000000
+Epoch 4/10
+----------
+train loss: 0.337043 acc: 0.917218
+val loss: 0.062115 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.319162 acc: 0.922692
+val loss: 0.124278 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.301894 acc: 0.927687
+val loss: 0.062505 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.281834 acc: 0.932586
+val loss: 0.069941 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.253741 acc: 0.937018
+val loss: 0.076072 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.217450 acc: 0.940839
+val loss: 0.061433 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.174124 acc: 0.945295
+val loss: 0.114626 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run4_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/curves/corrupt5_run4_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_final.pth
+corrupt5 run 4 finished in 44.3 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run4_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       4            0              209       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-6256161-1.jpeg              0           2  4.386574 misclassified_high_loss
+       4            1              308       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-4658666-1.jpeg              1           2  2.082442 misclassified_high_loss
+       4            2              648 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-8086850-1.jpeg              2           0  2.976261 misclassified_high_loss
+       4            3              936  /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-566040-1.jpeg              3           2  0.769945 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_tracin_train_indices.csv
+Num TracIn train indices: 5000
+Corrupted in scored subset: 4174
+Corrupted rate in scored subset: 0.8348
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_scored_subset_sanity.csv
+WARNING: scored subset corrupted rate is outside sanity range. Resampling TracIn indices once to avoid stale/biased index files.
+After resampling:
+Num TracIn train indices: 5000
+Corrupted in scored subset: 255
+Corrupted rate in scored subset: 0.051
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_scored_subset_sanity.csv
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/ckpts/corrupt5_run4_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/tracin/run4_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run4_auc_metrics.csv
+AUC metrics:
+ run_idx  num_scored  num_corrupted_in_scored  num_clean_in_scored  corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline  auroc_bottom  auroc_top  auroc_abs  auprc_bottom  auprc_top  auprc_abs best_auroc_direction  best_auroc
+       4        5000                      255                 4745                     0.051                    0.5                  0.051      0.833197   0.166803   0.861154      0.593578   0.050504   0.336802                  abs    0.861154
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run4_corrupt_detection_roc.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run4_corrupt_detection_pr.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/run4_score_distribution_by_corruption.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/run4_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       4  bottom_1pct    bottom  50        5000                        255                     0.051                      44               0.880                       0.172549               17.254902
+       4  bottom_5pct    bottom 250        5000                        255                     0.051                     158               0.632                       0.619608               12.392157
+       4 bottom_10pct    bottom 500        5000                        255                     0.051                     202               0.404                       0.792157                7.921569
+       4     top_1pct       top  50        5000                        255                     0.051                      13               0.260                       0.050980                5.098039
+       4     top_5pct       top 250        5000                        255                     0.051                      26               0.104                       0.101961                2.039216
+       4    top_10pct       top 500        5000                        255                     0.051                      30               0.060                       0.117647                1.176471
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_detection_results.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_summary.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_auc_summary.txt
+AUC summary:
+ auroc_bottom_mean  auroc_bottom_std  auroc_bottom_min  auroc_bottom_max  auroc_top_mean  auroc_top_std  auroc_top_min  auroc_top_max  auroc_abs_mean  auroc_abs_std  auroc_abs_min  auroc_abs_max  auprc_bottom_mean  auprc_bottom_std  auprc_bottom_min  auprc_bottom_max  auprc_top_mean  auprc_top_std  auprc_top_min  auprc_top_max  auprc_abs_mean  auprc_abs_std  auprc_abs_min  auprc_abs_max  best_auroc_mean  best_auroc_std  best_auroc_min  best_auroc_max  num_runs  mean_corrupted_rate_in_scored  random_auroc_baseline  random_auprc_baseline_mean
+           0.54223          0.177558             0.365          0.833197         0.45777       0.177558       0.166803          0.635        0.927765       0.041254       0.861154       0.959999           0.374535          0.135169          0.239598          0.593578        0.278332       0.164257       0.050504        0.50704        0.546498       0.162046       0.336802       0.712282         0.927765        0.041254        0.861154        0.959999         5                        0.04876                    0.5                     0.04876
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/auc_summary_bar.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_scored_subset_sanity.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_detection_summary.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/corrupt5_detection_summary.txt
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin-auroc/plots/corrupted_fraction_by_rank_group.png
+All done.
+Job finished at Tue Jun 23 09:42:37 CDT 2026

@@ -1,0 +1,751 @@
+device: cuda:0
+cwd: /u/zyu24/Resnet18
+train size: 83484
+val size: 32
+test size: 968
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/config.json
+================================================================================
+5% corruption detection run 1/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run0_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.423467 acc: 0.885571
+val loss: 0.172651 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.370339 acc: 0.906138
+val loss: 0.066704 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.350105 acc: 0.912953
+val loss: 0.086181 acc: 1.000000
+Epoch 4/10
+----------
+train loss: 0.337161 acc: 0.917337
+val loss: 0.076385 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.319065 acc: 0.923327
+val loss: 0.113851 acc: 0.968750
+Epoch 6/10
+----------
+train loss: 0.302777 acc: 0.928298
+val loss: 0.149701 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.281243 acc: 0.933544
+val loss: 0.068798 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.258229 acc: 0.937210
+val loss: 0.088934 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.224732 acc: 0.941270
+val loss: 0.103018 acc: 0.968750
+Epoch 10/10
+----------
+train loss: 0.178862 acc: 0.946301
+val loss: 0.152088 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run0_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run0_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_final.pth
+corrupt5 run 0 finished in 42.2 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run0_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       0            0                5       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-103044-10.jpeg              0           2  1.002727 misclassified_high_loss
+       0            1              376        /u/zyu24/Resnet18/OCT2017 /test/DME/DME-778975-1.jpeg              1           2  3.924256 misclassified_high_loss
+       0            2              591 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-4951152-1.jpeg              2           0  5.440070 misclassified_high_loss
+       0            3              757 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1951042-1.jpeg              3           1  1.924941 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_run_metrics.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/tracin_train_indices.csv
+Num TracIn train indices: 5000
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run0_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_corrupt5_run0_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run0_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run0_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       0  bottom_1pct    bottom  50        5000                       4174                    0.8348                      50               1.000                       0.011979                1.197892
+       0  bottom_5pct    bottom 250        5000                       4174                    0.8348                     249               0.996                       0.059655                1.193100
+       0 bottom_10pct    bottom 500        5000                       4174                    0.8348                     499               0.998                       0.119550                1.195496
+       0     top_1pct       top  50        5000                       4174                    0.8348                      50               1.000                       0.011979                1.197892
+       0     top_5pct       top 250        5000                       4174                    0.8348                     250               1.000                       0.059895                1.197892
+       0    top_10pct       top 500        5000                       4174                    0.8348                     500               1.000                       0.119789                1.197892
+================================================================================
+5% corruption detection run 2/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run1_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.426098 acc: 0.885343
+val loss: 0.124184 acc: 1.000000
+Epoch 2/10
+----------
+train loss: 0.370675 acc: 0.905874
+val loss: 0.198044 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.351353 acc: 0.912366
+val loss: 0.119495 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.334337 acc: 0.918763
+val loss: 0.132994 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.318340 acc: 0.923710
+val loss: 0.049323 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.303832 acc: 0.927687
+val loss: 0.067688 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.284776 acc: 0.932227
+val loss: 0.055442 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.258575 acc: 0.937617
+val loss: 0.084485 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.224357 acc: 0.941114
+val loss: 0.102932 acc: 0.968750
+Epoch 10/10
+----------
+train loss: 0.177092 acc: 0.945750
+val loss: 0.118527 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run1_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run1_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_final.pth
+corrupt5 run 1 finished in 42.4 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run1_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       1            0              100       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-2438783-2.jpeg              0           1  4.288570 misclassified_high_loss
+       1            1              272        /u/zyu24/Resnet18/OCT2017 /test/DME/DME-30521-12.jpeg              1           3  6.352933 misclassified_high_loss
+       1            2              642 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-7915033-3.jpeg              2           0  2.457744 misclassified_high_loss
+       1            3              951  /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-655117-1.jpeg              3           3  0.500044   highest_loss_in_class
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_run_metrics.csv
+Reusing TracIn train indices: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/tracin_train_indices.csv
+Num TracIn train indices: 5000
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run1_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_corrupt5_run1_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run1_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run1_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       1  bottom_1pct    bottom  50        5000                        244                    0.0488                      40               0.800                       0.163934               16.393443
+       1  bottom_5pct    bottom 250        5000                        244                    0.0488                     110               0.440                       0.450820                9.016393
+       1 bottom_10pct    bottom 500        5000                        244                    0.0488                     122               0.244                       0.500000                5.000000
+       1     top_1pct       top  50        5000                        244                    0.0488                      13               0.260                       0.053279                5.327869
+       1     top_5pct       top 250        5000                        244                    0.0488                      43               0.172                       0.176230                3.524590
+       1    top_10pct       top 500        5000                        244                    0.0488                      65               0.130                       0.266393                2.663934
+================================================================================
+5% corruption detection run 3/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run2_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.424484 acc: 0.886206
+val loss: 0.147862 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.371174 acc: 0.905695
+val loss: 0.078451 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.351750 acc: 0.911863
+val loss: 0.110155 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.334970 acc: 0.918835
+val loss: 0.092562 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.320698 acc: 0.923818
+val loss: 0.061565 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.305408 acc: 0.927998
+val loss: 0.058199 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.285889 acc: 0.933089
+val loss: 0.061303 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.263547 acc: 0.936491
+val loss: 0.087664 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.233599 acc: 0.940935
+val loss: 0.106788 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.191090 acc: 0.944564
+val loss: 0.093953 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run2_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run2_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_final.pth
+corrupt5 run 2 finished in 42.5 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run2_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       2            0               65        /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-172472-6.jpeg              0           2  0.785510 misclassified_high_loss
+       2            1              331       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-5802218-1.jpeg              1           0  1.889848 misclassified_high_loss
+       2            2              598 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-5477211-1.jpeg              2           0  9.125838 misclassified_high_loss
+       2            3              782 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-2182640-1.jpeg              3           1  1.519756 misclassified_high_loss
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_run_metrics.csv
+Reusing TracIn train indices: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/tracin_train_indices.csv
+Num TracIn train indices: 5000
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run2_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_corrupt5_run2_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run2_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run2_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       2  bottom_1pct    bottom  50        5000                        254                    0.0508                      29               0.580                       0.114173               11.417323
+       2  bottom_5pct    bottom 250        5000                        254                    0.0508                      49               0.196                       0.192913                3.858268
+       2 bottom_10pct    bottom 500        5000                        254                    0.0508                      65               0.130                       0.255906                2.559055
+       2     top_1pct       top  50        5000                        254                    0.0508                      49               0.980                       0.192913               19.291339
+       2     top_5pct       top 250        5000                        254                    0.0508                     126               0.504                       0.496063                9.921260
+       2    top_10pct       top 500        5000                        254                    0.0508                     134               0.268                       0.527559                5.275591
+================================================================================
+5% corruption detection run 4/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run3_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.427156 acc: 0.884289
+val loss: 0.179422 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.374562 acc: 0.904581
+val loss: 0.139792 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.353946 acc: 0.912774
+val loss: 0.159068 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.336500 acc: 0.917397
+val loss: 0.110008 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.321383 acc: 0.922308
+val loss: 0.133040 acc: 0.968750
+Epoch 6/10
+----------
+train loss: 0.304491 acc: 0.927771
+val loss: 0.069993 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.285761 acc: 0.932586
+val loss: 0.073407 acc: 1.000000
+Epoch 8/10
+----------
+train loss: 0.260686 acc: 0.937581
+val loss: 0.047952 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.229876 acc: 0.940456
+val loss: 0.094799 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.185924 acc: 0.944744
+val loss: 0.036893 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run3_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run3_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_final.pth
+corrupt5 run 3 finished in 43.1 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run3_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       3            0              203       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-6190971-1.jpeg              0           1  3.975842 misclassified_high_loss
+       3            1              454       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-8847144-1.jpeg              1           2  2.532577 misclassified_high_loss
+       3            2              635 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-7710023-1.jpeg              2           0  1.167517 misclassified_high_loss
+       3            3              733 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-1073137-1.jpeg              3           3  0.727422   highest_loss_in_class
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_run_metrics.csv
+Reusing TracIn train indices: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/tracin_train_indices.csv
+Num TracIn train indices: 5000
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run3_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_corrupt5_run3_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run3_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run3_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       3  bottom_1pct    bottom  50        5000                        259                    0.0518                      38               0.760                       0.146718               14.671815
+       3  bottom_5pct    bottom 250        5000                        259                    0.0518                      73               0.292                       0.281853                5.637066
+       3 bottom_10pct    bottom 500        5000                        259                    0.0518                      79               0.158                       0.305019                3.050193
+       3     top_1pct       top  50        5000                        259                    0.0518                      38               0.760                       0.146718               14.671815
+       3     top_5pct       top 250        5000                        259                    0.0518                     133               0.532                       0.513514               10.270270
+       3    top_10pct       top 500        5000                        259                    0.0518                     140               0.280                       0.540541                5.405405
+================================================================================
+5% corruption detection run 5/5
+================================================================================
+num corrupted samples: 4174
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run4_corrupted_indices.csv
+Epoch 1/10
+----------
+train loss: 0.422177 acc: 0.886721
+val loss: 0.095381 acc: 0.968750
+Epoch 2/10
+----------
+train loss: 0.373279 acc: 0.905132
+val loss: 0.207650 acc: 0.937500
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch02.pth
+Epoch 3/10
+----------
+train loss: 0.349843 acc: 0.913037
+val loss: 0.102413 acc: 0.968750
+Epoch 4/10
+----------
+train loss: 0.337647 acc: 0.916894
+val loss: 0.067568 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch04.pth
+Epoch 5/10
+----------
+train loss: 0.319701 acc: 0.922728
+val loss: 0.099038 acc: 1.000000
+Epoch 6/10
+----------
+train loss: 0.301087 acc: 0.928549
+val loss: 0.073134 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch06.pth
+Epoch 7/10
+----------
+train loss: 0.283180 acc: 0.932310
+val loss: 0.100210 acc: 0.968750
+Epoch 8/10
+----------
+train loss: 0.256263 acc: 0.937425
+val loss: 0.066563 acc: 1.000000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch08.pth
+Epoch 9/10
+----------
+train loss: 0.221459 acc: 0.941474
+val loss: 0.055370 acc: 1.000000
+Epoch 10/10
+----------
+train loss: 0.179379 acc: 0.945618
+val loss: 0.079957 acc: 0.968750
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch10.pth
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run4_curve.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/curves/corrupt5_run4_loss_curve.png
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_final.pth
+corrupt5 run 4 finished in 42.1 min
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run4_target_selection.csv
+Selected target samples:
+ run_idx  target_rank  target_test_idx                                                  target_path  target_y_true  ref_y_pred  ref_loss        selection_reason
+       4            0              199       /u/zyu24/Resnet18/OCT2017 /test/CNV/CNV-5904584-3.jpeg              0           1  3.511058 misclassified_high_loss
+       4            1              308       /u/zyu24/Resnet18/OCT2017 /test/DME/DME-4658666-1.jpeg              1           2  0.932905 misclassified_high_loss
+       4            2              689 /u/zyu24/Resnet18/OCT2017 /test/DRUSEN/DRUSEN-8549730-7.jpeg              2           1  4.263228 misclassified_high_loss
+       4            3              791 /u/zyu24/Resnet18/OCT2017 /test/NORMAL/NORMAL-2312921-1.jpeg              3           3  0.707326   highest_loss_in_class
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_run_metrics.csv
+Reusing TracIn train indices: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/tracin_train_indices.csv
+Num TracIn train indices: 5000
+Loaded ckpt epoch: 2
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch02.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch02_multi_target_scores.csv
+Loaded ckpt epoch: 4
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch04.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch04_multi_target_scores.csv
+Loaded ckpt epoch: 6
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch06.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch06_multi_target_scores.csv
+Loaded ckpt epoch: 8
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch08.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch08_multi_target_scores.csv
+Loaded ckpt epoch: 10
+Scoring checkpoint: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/ckpts/corrupt5_run4_ref_epoch10.pth
+Num train samples to score: 5000
+Num target samples: 4
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 1000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 1500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 2000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 2500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 3000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 3500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 4000/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 4500/5000
+saved partial /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv: 5000/5000
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_corrupt5_run4_ref_epoch10_multi_target_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/tracin/run4_final_tracin_scores.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/run4_detection_summary.csv
+ run_idx   rank_group direction   k  num_scored  total_corrupted_in_scored  corrupted_rate_in_scored  num_corrupted_in_group  corrupted_fraction  recall_among_scored_corrupted  enrichment_over_random
+       4  bottom_1pct    bottom  50        5000                        216                    0.0432                      40               0.800                       0.185185               18.518519
+       4  bottom_5pct    bottom 250        5000                        216                    0.0432                      91               0.364                       0.421296                8.425926
+       4 bottom_10pct    bottom 500        5000                        216                    0.0432                      94               0.188                       0.435185                4.351852
+       4     top_1pct       top  50        5000                        216                    0.0432                      21               0.420                       0.097222                9.722222
+       4     top_5pct       top 250        5000                        216                    0.0432                      83               0.332                       0.384259                7.685185
+       4    top_10pct       top 500        5000                        216                    0.0432                     104               0.208                       0.481481                4.814815
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_detection_results.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_detection_summary.csv
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/corrupt5_detection_summary.txt
+saved: /u/zyu24/Resnet18/results/exp-corrupt5-tracin/plots/corrupted_fraction_by_rank_group.png
+All done.
