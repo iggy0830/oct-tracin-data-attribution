@@ -1,0 +1,21 @@
+Paired-repeat block-combined diagnostics, seeds 0..29
+Delta is computed per seed as LDS(subset, seed) - baseline(seed).
+Noise-corrected signal std = sqrt(max(observed_std^2 - rms_sem^2, 0)).
+
+Noise-corrected SNR summary
+                 metric  n_subsets  n_repeats  observed_across_subset_std  mean_sem  median_sem  rms_sem  mean_sem_over_observed_std  rms_sem_over_observed_std  noise_corrected_signal_std  observed_snr_over_rms_sem  noise_corrected_snr_over_rms_sem  reliability_fraction  spearman_trak  pearson_trak
+          delta_ce_loss        100         30                    0.144099  0.160517    0.152904 0.167292                    1.113939                   1.160953                         0.0                   0.861361                               0.0                   0.0      -0.010657     -0.052631
+delta_negative_log_odds        100         30                    0.345908  0.459394    0.452567 0.462378                    1.328080                   1.336707                         0.0                   0.748107                               0.0                   0.0       0.047825      0.069048
+  delta_negative_margin        100         30                    0.347540  0.462499    0.456931 0.465427                    1.330778                   1.339204                         0.0                   0.746712                               0.0                   0.0       0.049181      0.067112
+ delta_probability_drop        100         30                    0.019433  0.024182    0.024187 0.024408                    1.244361                   1.256003                         0.0                   0.796177                               0.0                   0.0       0.117816      0.100058
+
+Paired-delta correlations
+                 metric score  spearman  spearman_p_value   pearson  pearson_p_value                     source
+          delta_ce_loss  TRAK -0.010657          0.916190 -0.052631         0.603026 paired_delta_seed0_29_mean
+          delta_ce_loss -TRAK  0.010657          0.916190  0.052631         0.603026 paired_delta_seed0_29_mean
+delta_negative_log_odds  TRAK  0.047825          0.636566  0.069048         0.494851 paired_delta_seed0_29_mean
+delta_negative_log_odds -TRAK -0.047825          0.636566 -0.069048         0.494851 paired_delta_seed0_29_mean
+  delta_negative_margin  TRAK  0.049181          0.627024  0.067112         0.507052 paired_delta_seed0_29_mean
+  delta_negative_margin -TRAK -0.049181          0.627024 -0.067112         0.507052 paired_delta_seed0_29_mean
+ delta_probability_drop  TRAK  0.117816          0.243042  0.100058         0.321935 paired_delta_seed0_29_mean
+ delta_probability_drop -TRAK -0.117816          0.243042 -0.100058         0.321935 paired_delta_seed0_29_mean

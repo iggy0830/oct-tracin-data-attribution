@@ -1,0 +1,169 @@
+Uniform full-test random-32 target TRAK/LDS analysis (seed 42)
+32 targets sampled uniformly without replacement from the complete test set with seed 42; no class balancing or performance filtering.
+No filtering by prediction, loss, confidence, or correlation.
+No model was trained.
+
+Observed metrics: negative log-odds change, negative margin change, true-class probability drop, and cross-entropy loss change. Both Spearman and Pearson correlations are reported with p-values.
+
+Consistency
+original_8_target_score_max_abs_diff: nan
+
+original_8_target_score_relative_rmse: nan
+
+               scope     group test_idx  class                  metric  spearman  spearman_p_value   pearson  pearson_p_value
+          per_target  target_1       25    CNV delta_negative_log_odds  0.023306          0.817964  0.039446         0.696791
+          per_target  target_2       27    CNV delta_negative_log_odds -0.041332          0.683054 -0.009842         0.922579
+          per_target  target_3       30    CNV delta_negative_log_odds -0.105683          0.295343 -0.086432         0.392519
+          per_target  target_4       32    CNV delta_negative_log_odds -0.046277          0.647532  0.025407         0.801881
+          per_target  target_5       89    CNV delta_negative_log_odds  0.054953          0.587105  0.079809         0.429927
+          per_target  target_6       95    CNV delta_negative_log_odds  0.009781          0.923058  0.024208         0.811054
+          per_target  target_7      104    CNV delta_negative_log_odds  0.055170          0.585634  0.004976         0.960815
+          per_target  target_8      114    CNV delta_negative_log_odds -0.099982          0.322305 -0.049226         0.626705
+          per_target  target_9      142    CNV delta_negative_log_odds -0.036052          0.721766  0.027412         0.786601
+          per_target target_10      203    CNV delta_negative_log_odds  0.040168          0.691522  0.020630         0.838563
+          per_target target_11      223    CNV delta_negative_log_odds -0.006589          0.948127 -0.035340         0.727042
+          per_target target_12      225    CNV delta_negative_log_odds  0.035572          0.725322 -0.025132         0.803977
+          per_target target_13      228    CNV delta_negative_log_odds  0.027459          0.786248  0.062973         0.533659
+          per_target target_14      238    CNV delta_negative_log_odds  0.019502          0.847283  0.042326         0.675853
+          per_target target_15      250    DME delta_negative_log_odds  0.039028          0.699853  0.066855         0.508689
+          per_target target_16      281    DME delta_negative_log_odds -0.092061          0.362309 -0.080827         0.424049
+          per_target target_17      429    DME delta_negative_log_odds  0.017714          0.861139  0.036343         0.719607
+          per_target target_18      432    DME delta_negative_log_odds -0.177534          0.077214 -0.182902         0.068542
+          per_target target_19      517 DRUSEN delta_negative_log_odds  0.021386          0.832734  0.048258         0.633508
+          per_target target_20      558 DRUSEN delta_negative_log_odds  0.051989          0.607459  0.019057         0.850730
+          per_target target_21      574 DRUSEN delta_negative_log_odds -0.006121          0.951807  0.026102         0.796577
+          per_target target_22      604 DRUSEN delta_negative_log_odds -0.091065          0.367548 -0.077068         0.445983
+          per_target target_23      616 DRUSEN delta_negative_log_odds  0.174269          0.082904  0.176832         0.078410
+          per_target target_24      654 DRUSEN delta_negative_log_odds -0.002628          0.979295  0.020753         0.837620
+          per_target target_25      665 DRUSEN delta_negative_log_odds  0.133849          0.184294  0.079513         0.431648
+          per_target target_26      692 DRUSEN delta_negative_log_odds -0.018374          0.856019  0.008798         0.930773
+          per_target target_27      718 DRUSEN delta_negative_log_odds -0.009277          0.927012 -0.006978         0.945065
+          per_target target_28      733 NORMAL delta_negative_log_odds -0.058074          0.566021 -0.052531         0.603718
+          per_target target_29      754 NORMAL delta_negative_log_odds  0.051401          0.611534  0.118416         0.240633
+          per_target target_30      758 NORMAL delta_negative_log_odds  0.090945          0.368182 -0.007566         0.940449
+          per_target target_31      759 NORMAL delta_negative_log_odds -0.101482          0.315061 -0.077740         0.442020
+          per_target target_32      913 NORMAL delta_negative_log_odds  0.141470          0.160323  0.138771         0.168533
+           per_class       CNV      all    CNV delta_negative_log_odds -0.005041          0.960304  0.003947         0.968911
+           per_class       DME      all    DME delta_negative_log_odds -0.068479          0.498422 -0.083095         0.411120
+           per_class    DRUSEN      all DRUSEN delta_negative_log_odds  0.068587          0.497743  0.038942         0.700484
+           per_class    NORMAL      all NORMAL delta_negative_log_odds  0.081776          0.418609  0.109680         0.277348
+      target_summary      mean      all    all delta_negative_log_odds  0.002982               NaN  0.011728              NaN
+      target_summary    median      all    all delta_negative_log_odds  0.013747               NaN  0.020691              NaN
+aggregate_32_targets       all      all    all delta_negative_log_odds -0.025131          0.803991  0.005714         0.955007
+          per_target  target_1       25    CNV   delta_negative_margin  0.023882          0.813545  0.040689         0.687728
+          per_target  target_2       27    CNV   delta_negative_margin -0.045101          0.655914 -0.012250         0.903722
+          per_target  target_3       30    CNV   delta_negative_margin -0.112943          0.263218 -0.093731         0.353630
+          per_target  target_4       32    CNV   delta_negative_margin -0.045809          0.650863  0.026576         0.792966
+          per_target  target_5       89    CNV   delta_negative_margin  0.056262          0.578222  0.081445         0.420500
+          per_target  target_6       95    CNV   delta_negative_margin  0.001560          0.987709  0.017434         0.863310
+          per_target  target_7      104    CNV   delta_negative_margin  0.038128          0.706455 -0.001829         0.985591
+          per_target  target_8      114    CNV   delta_negative_margin -0.096106          0.341514 -0.046390         0.646725
+          per_target  target_9      142    CNV   delta_negative_margin -0.037348          0.712194  0.022775         0.822043
+          per_target target_10      203    CNV   delta_negative_margin  0.043888          0.664597  0.022548         0.823791
+          per_target target_11      223    CNV   delta_negative_margin -0.003588          0.971735 -0.035473         0.726050
+          per_target target_12      225    CNV   delta_negative_margin  0.019538          0.847005 -0.034091         0.736323
+          per_target target_13      228    CNV   delta_negative_margin  0.022022          0.827835  0.061190         0.545328
+          per_target target_14      238    CNV   delta_negative_margin  0.018878          0.852114  0.041146         0.684402
+          per_target target_15      250    DME   delta_negative_margin  0.036580          0.717861  0.054886         0.587566
+          per_target target_16      281    DME   delta_negative_margin -0.082292          0.415669 -0.076814         0.447491
+          per_target target_17      429    DME   delta_negative_margin  0.017786          0.860580  0.037986         0.707501
+          per_target target_18      432    DME   delta_negative_margin -0.168461          0.093851 -0.176710         0.078619
+          per_target target_19      517 DRUSEN   delta_negative_margin  0.015614          0.877466  0.047624         0.637987
+          per_target target_20      558 DRUSEN   delta_negative_margin  0.050081          0.620724  0.022813         0.821754
+          per_target target_21      574 DRUSEN   delta_negative_margin -0.001932          0.984778  0.026591         0.792851
+          per_target target_22      604 DRUSEN   delta_negative_margin -0.100798          0.318351 -0.080806         0.424168
+          per_target target_23      616 DRUSEN   delta_negative_margin  0.179442          0.074036  0.179474         0.073984
+          per_target target_24      654 DRUSEN   delta_negative_margin -0.003252          0.974381  0.019865         0.844474
+          per_target target_25      665 DRUSEN   delta_negative_margin  0.125269          0.214298  0.075793         0.453569
+          per_target target_26      692 DRUSEN   delta_negative_margin -0.023210          0.818701  0.003800         0.970069
+          per_target target_27      718 DRUSEN   delta_negative_margin -0.021866          0.829036 -0.009658         0.924022
+          per_target target_28      733 NORMAL   delta_negative_margin -0.065503          0.517317 -0.054801         0.588146
+          per_target target_29      754 NORMAL   delta_negative_margin  0.060090          0.552591  0.127358         0.206692
+          per_target target_30      758 NORMAL   delta_negative_margin  0.098290          0.330603  0.003458         0.972762
+          per_target target_31      759 NORMAL   delta_negative_margin -0.102406          0.310652 -0.069509         0.491966
+          per_target target_32      913 NORMAL   delta_negative_margin  0.131617          0.191787  0.139469         0.166380
+           per_class       CNV      all    CNV   delta_negative_margin -0.002232          0.982415  0.003690         0.970935
+           per_class       DME      all    DME   delta_negative_margin -0.069211          0.493831 -0.078549         0.437265
+           per_class    DRUSEN      all DRUSEN   delta_negative_margin  0.066043          0.513862  0.037936         0.707862
+           per_class    NORMAL      all NORMAL   delta_negative_margin  0.084344          0.404096  0.115977         0.250527
+      target_summary      mean      all    all   delta_negative_margin  0.000885               NaN  0.011277              NaN
+      target_summary    median      all    all   delta_negative_margin  0.008587               NaN  0.021206              NaN
+aggregate_32_targets       all      all    all   delta_negative_margin -0.021842          0.829220  0.006163         0.951472
+          per_target  target_1       25    CNV  delta_probability_drop  0.024713          0.807181  0.220457         0.027521
+          per_target  target_2       27    CNV  delta_probability_drop -0.041716          0.680270  0.159887         0.112059
+          per_target  target_3       30    CNV  delta_probability_drop -0.104906          0.298926 -0.228417         0.022268
+          per_target  target_4       32    CNV  delta_probability_drop -0.046541          0.645656 -0.012466         0.902031
+          per_target  target_5       89    CNV  delta_probability_drop  0.055045          0.586481  0.212121         0.034115
+          per_target  target_6       95    CNV  delta_probability_drop  0.010069          0.920798 -0.125930         0.211868
+          per_target  target_7      104    CNV  delta_probability_drop  0.054606          0.589474 -0.128358         0.203118
+          per_target  target_8      114    CNV  delta_probability_drop -0.098827          0.327952  0.137013         0.174044
+          per_target  target_9      142    CNV  delta_probability_drop -0.036076          0.721588  0.010029         0.921117
+          per_target target_10      203    CNV  delta_probability_drop  0.039640          0.695373  0.061320         0.544473
+          per_target target_11      223    CNV  delta_probability_drop -0.006589          0.948127 -0.031323         0.757040
+          per_target target_12      225    CNV  delta_probability_drop  0.035854          0.723231 -0.046500         0.645948
+          per_target target_13      228    CNV  delta_probability_drop  0.028305          0.779823  0.053676         0.595836
+          per_target target_14      238    CNV  delta_probability_drop  0.019503          0.847277  0.054036         0.593368
+          per_target target_15      250    DME  delta_probability_drop  0.035708          0.724310  0.112422         0.265440
+          per_target target_16      281    DME  delta_probability_drop -0.085658          0.396789 -0.026162         0.796116
+          per_target target_17      429    DME  delta_probability_drop  0.017714          0.861139  0.084082         0.405566
+          per_target target_18      432    DME  delta_probability_drop -0.177600          0.077102 -0.148129         0.141346
+          per_target target_19      517 DRUSEN  delta_probability_drop  0.024780          0.806674 -0.003038         0.976071
+          per_target target_20      558 DRUSEN  delta_probability_drop  0.051989          0.607459  0.053761         0.595259
+          per_target target_21      574 DRUSEN  delta_probability_drop -0.005821          0.954167 -0.044949         0.656996
+          per_target target_22      604 DRUSEN  delta_probability_drop -0.087983          0.384049 -0.061479         0.543429
+          per_target target_23      616 DRUSEN  delta_probability_drop  0.178105          0.076252  0.205882         0.039878
+          per_target target_24      654 DRUSEN  delta_probability_drop -0.006938          0.945377 -0.074571         0.460903
+          per_target target_25      665 DRUSEN  delta_probability_drop  0.132012          0.190445 -0.062615         0.535993
+          per_target target_26      692 DRUSEN  delta_probability_drop -0.014884          0.883150  0.025783         0.799007
+          per_target target_27      718 DRUSEN  delta_probability_drop -0.008977          0.929366 -0.098030         0.331890
+          per_target target_28      733 NORMAL  delta_probability_drop -0.058514          0.563072 -0.018605         0.854230
+          per_target target_29      754 NORMAL  delta_probability_drop  0.051401          0.611534  0.121791         0.227396
+          per_target target_30      758 NORMAL  delta_probability_drop  0.091388          0.365845  0.114699         0.255821
+          per_target target_31      759 NORMAL  delta_probability_drop -0.102071          0.312244 -0.060095         0.552556
+          per_target target_32      913 NORMAL  delta_probability_drop  0.141423          0.160465  0.108141         0.284188
+           per_class       CNV      all    CNV  delta_probability_drop -0.083060          0.411315  0.103910         0.303564
+           per_class       DME      all    DME  delta_probability_drop -0.041488          0.681922 -0.035857         0.723207
+           per_class    DRUSEN      all DRUSEN  delta_probability_drop  0.032883          0.745343 -0.000894         0.992960
+           per_class    NORMAL      all NORMAL  delta_probability_drop  0.072187          0.475395  0.130952         0.194062
+      target_summary      mean      all    all  delta_probability_drop  0.003411               NaN  0.017639              NaN
+      target_summary    median      all    all  delta_probability_drop  0.013891               NaN  0.003495              NaN
+aggregate_32_targets       all      all    all  delta_probability_drop  0.138050          0.170778  0.156246         0.120575
+          per_target  target_1       25    CNV           delta_ce_loss  0.024713          0.807181  0.153166         0.128160
+          per_target  target_2       27    CNV           delta_ce_loss -0.041716          0.680270  0.182708         0.068841
+          per_target  target_3       30    CNV           delta_ce_loss -0.104906          0.298926 -0.191988         0.055673
+          per_target  target_4       32    CNV           delta_ce_loss -0.046541          0.645656  0.050632         0.616882
+          per_target  target_5       89    CNV           delta_ce_loss  0.055045          0.586481  0.188949         0.059737
+          per_target  target_6       95    CNV           delta_ce_loss  0.010069          0.920798 -0.135463         0.179014
+          per_target  target_7      104    CNV           delta_ce_loss  0.054606          0.589474 -0.155890         0.121434
+          per_target  target_8      114    CNV           delta_ce_loss -0.098827          0.327952  0.120205         0.233549
+          per_target  target_9      142    CNV           delta_ce_loss -0.036076          0.721588  0.047524         0.638687
+          per_target target_10      203    CNV           delta_ce_loss  0.039640          0.695373  0.139911         0.165028
+          per_target target_11      223    CNV           delta_ce_loss -0.006589          0.948127 -0.087335         0.387577
+          per_target target_12      225    CNV           delta_ce_loss  0.035854          0.723231 -0.106409         0.292018
+          per_target target_13      228    CNV           delta_ce_loss  0.028305          0.779823  0.054928         0.587280
+          per_target target_14      238    CNV           delta_ce_loss  0.019503          0.847277  0.166480         0.097834
+          per_target target_15      250    DME           delta_ce_loss  0.035708          0.724310  0.116140         0.249858
+          per_target target_16      281    DME           delta_ce_loss -0.085658          0.396789 -0.034058         0.736570
+          per_target target_17      429    DME           delta_ce_loss  0.017714          0.861139  0.071189         0.481537
+          per_target target_18      432    DME           delta_ce_loss -0.177600          0.077102 -0.070219         0.487547
+          per_target target_19      517 DRUSEN           delta_ce_loss  0.024780          0.806674  0.033049         0.744101
+          per_target target_20      558 DRUSEN           delta_ce_loss  0.051989          0.607459  0.073153         0.469493
+          per_target target_21      574 DRUSEN           delta_ce_loss -0.005821          0.954167  0.015265         0.880184
+          per_target target_22      604 DRUSEN           delta_ce_loss -0.087983          0.384049 -0.051083         0.613741
+          per_target target_23      616 DRUSEN           delta_ce_loss  0.178105          0.076252  0.171550         0.087895
+          per_target target_24      654 DRUSEN           delta_ce_loss -0.006938          0.945377 -0.091143         0.367137
+          per_target target_25      665 DRUSEN           delta_ce_loss  0.132012          0.190445 -0.188189         0.060789
+          per_target target_26      692 DRUSEN           delta_ce_loss -0.014884          0.883150  0.129820         0.197979
+          per_target target_27      718 DRUSEN           delta_ce_loss -0.008977          0.929366 -0.073068         0.470013
+          per_target target_28      733 NORMAL           delta_ce_loss -0.058514          0.563072  0.089572         0.375489
+          per_target target_29      754 NORMAL           delta_ce_loss  0.051401          0.611534  0.146977         0.144503
+          per_target target_30      758 NORMAL           delta_ce_loss  0.091388          0.365845  0.038176         0.706102
+          per_target target_31      759 NORMAL           delta_ce_loss -0.102071          0.312244 -0.016629         0.869562
+          per_target target_32      913 NORMAL           delta_ce_loss  0.141423          0.160465  0.041867         0.679176
+           per_class       CNV      all    CNV           delta_ce_loss -0.067339          0.505617  0.167041         0.096693
+           per_class       DME      all    DME           delta_ce_loss -0.026775          0.791450 -0.019415         0.847955
+           per_class    DRUSEN      all DRUSEN           delta_ce_loss  0.044572          0.659691 -0.013431         0.894488
+           per_class    NORMAL      all NORMAL           delta_ce_loss  0.063954          0.527288  0.134831         0.181067
+      target_summary      mean      all    all           delta_ce_loss  0.003411               NaN  0.025931              NaN
+      target_summary    median      all    all           delta_ce_loss  0.013891               NaN  0.044696              NaN
+aggregate_32_targets       all      all    all           delta_ce_loss  0.195128          0.051716  0.167380         0.096009

@@ -1,0 +1,42 @@
+100-subset LDS noise diagnostic for random32_fulltest_seed42
+No TRAK recomputation; target selection and original results unchanged.
+
+selected_subsets: 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99
+baseline_repeats: 10
+lds_repeats_per_subset: 10
+
+Score sign policy: report both raw TRAK and -TRAK explicitly; no hidden sign flip.
+
+SNR definitions
+signal = sample std across selected subset expected effects
+single LDS noise = mean within-mask sample std across repeated LDS trainings
+averaged LDS noise = single LDS noise / sqrt(lds_repeats)
+averaged baseline noise = baseline aggregate noise / sqrt(baseline_repeats)
+combined averaged noise = sqrt(averaged_lds_noise^2 + averaged_baseline_noise^2)
+Averaged-noise SNR matches repeated_training_average correlation.
+
+SNR summary
+                 metric  n_subsets  baseline_repeats  lds_repeats  signal_std_across_subset_expected_effects  baseline_noise_std_single_aggregate_32  lds_within_mask_noise_std_single_mean  combined_single_effect_noise_std  averaged_baseline_noise_std_aggregate_32  averaged_lds_within_mask_noise_std_mean  combined_averaged_effect_noise_std  snr_signal_over_single_lds_noise  snr_signal_over_single_combined_noise  snr_signal_over_averaged_lds_noise  snr_signal_over_averaged_combined_noise
+          delta_ce_loss        100                10           10                                   0.231814                                0.182568                               0.637010                          0.662656                                  0.057733                                 0.201440                            0.209550                          0.363909                               0.349825                            1.150781                                 1.106244
+delta_negative_log_odds        100                10           10                                   0.562202                                1.419587                               1.691022                          2.207891                                  0.448913                                 0.534748                            0.698196                          0.332463                               0.254633                            1.051341                                 0.805221
+  delta_negative_margin        100                10           10                                   0.562276                                1.414519                               1.702640                          2.213559                                  0.447310                                 0.538422                            0.699989                          0.330238                               0.254015                            1.044304                                 0.803265
+ delta_probability_drop        100                10           10                                   0.031690                                0.044181                               0.093692                          0.103586                                  0.013971                                 0.029628                            0.032757                          0.338233                               0.305926                            1.069586                                 0.967422
+
+Correlation after averaging repeated LDS effects
+score                  metric  n_subsets  spearman  spearman_p_value   pearson  pearson_p_value                                         source
+ TRAK           delta_ce_loss        100 -0.041764          0.679921 -0.060908         0.547185                      repeated_training_average
+-TRAK           delta_ce_loss        100  0.041764          0.679921  0.060908         0.547185                      repeated_training_average
+ TRAK delta_negative_log_odds        100  0.004044          0.968144 -0.001621         0.987227                      repeated_training_average
+-TRAK delta_negative_log_odds        100 -0.004044          0.968144  0.001621         0.987227                      repeated_training_average
+ TRAK   delta_negative_margin        100  0.010357          0.918542  0.005647         0.955534                      repeated_training_average
+-TRAK   delta_negative_margin        100 -0.010357          0.918542 -0.005647         0.955534                      repeated_training_average
+ TRAK  delta_probability_drop        100  0.025407          0.801882  0.036381         0.719331                      repeated_training_average
+-TRAK  delta_probability_drop        100 -0.025407          0.801882 -0.036381         0.719331                      repeated_training_average
+ TRAK           delta_ce_loss        100  0.195128          0.051716  0.167380         0.096009 original_single_training_same_selected_subsets
+-TRAK           delta_ce_loss        100 -0.195128          0.051716 -0.167380         0.096009 original_single_training_same_selected_subsets
+ TRAK delta_negative_log_odds        100 -0.025131          0.803991  0.005714         0.955007 original_single_training_same_selected_subsets
+-TRAK delta_negative_log_odds        100  0.025131          0.803991 -0.005714         0.955007 original_single_training_same_selected_subsets
+ TRAK   delta_negative_margin        100 -0.021842          0.829220  0.006163         0.951472 original_single_training_same_selected_subsets
+-TRAK   delta_negative_margin        100  0.021842          0.829220 -0.006163         0.951472 original_single_training_same_selected_subsets
+ TRAK  delta_probability_drop        100  0.138050          0.170778  0.156246         0.120575 original_single_training_same_selected_subsets
+-TRAK  delta_probability_drop        100 -0.138050          0.170778 -0.156246         0.120575 original_single_training_same_selected_subsets

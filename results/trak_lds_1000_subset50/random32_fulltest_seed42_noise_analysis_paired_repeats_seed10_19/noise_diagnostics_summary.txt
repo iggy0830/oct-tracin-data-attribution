@@ -1,0 +1,21 @@
+Paired-repeat noise diagnostics
+Delta is computed per repeat as LDS(subset, repeat) - baseline(repeat).
+Noise-corrected signal std = sqrt(max(observed_std^2 - rms_sem^2, 0)).
+
+Noise-corrected SNR summary
+                 metric  n_subsets  n_repeats  observed_across_subset_std  mean_sem  median_sem  rms_sem  mean_sem_over_observed_std  rms_sem_over_observed_std  noise_corrected_signal_std  observed_snr_over_rms_sem  noise_corrected_snr_over_rms_sem  reliability_fraction  mean_abs_effect  spearman_trak  pearson_trak
+          delta_ce_loss        100         10                    0.229146  0.222172    0.200223 0.249929                    0.969566                   1.090698                         0.0                   0.916844                               0.0                   0.0         0.186944       0.023978      0.032602
+delta_negative_log_odds        100         10                    0.443194  0.734680    0.745052 0.752403                    1.657694                   1.697685                         0.0                   0.589037                               0.0                   0.0         1.319352       0.018386      0.049306
+  delta_negative_margin        100         10                    0.442577  0.739193    0.746814 0.756895                    1.670201                   1.710199                         0.0                   0.584727                               0.0                   0.0         1.353630       0.021734      0.051374
+ delta_probability_drop        100         10                    0.032384  0.037528    0.036939 0.038639                    1.158846                   1.193150                         0.0                   0.838118                               0.0                   0.0         0.037896       0.101422      0.138107
+
+Paired-delta correlations
+                 metric score  spearman  spearman_p_value   pearson  pearson_p_value            source
+          delta_ce_loss  TRAK  0.023978          0.812809  0.032602         0.747447 paired_delta_mean
+          delta_ce_loss -TRAK -0.023978          0.812809 -0.032602         0.747447 paired_delta_mean
+delta_negative_log_odds  TRAK  0.018386          0.855926  0.049306         0.626149 paired_delta_mean
+delta_negative_log_odds -TRAK -0.018386          0.855926 -0.049306         0.626149 paired_delta_mean
+  delta_negative_margin  TRAK  0.021734          0.830052  0.051374         0.611724 paired_delta_mean
+  delta_negative_margin -TRAK -0.021734          0.830052 -0.051374         0.611724 paired_delta_mean
+ delta_probability_drop  TRAK  0.101422          0.315349  0.138107         0.170600 paired_delta_mean
+ delta_probability_drop -TRAK -0.101422          0.315349 -0.138107         0.170600 paired_delta_mean
